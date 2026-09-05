@@ -1,0 +1,13 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Kündigung</title></head>
+<body>
+<h1>Schade, dass Sie gehen möchten</h1>
+<section><h2>Unser Angebot an Sie</h2>
+<p>Bleiben Sie dabei und sparen Sie 50 % Rabatt für die nächsten sechs Monate.</p>
+<p>Oder möchten Sie Ihr Abo lieber pausieren? Sie können Ihren Vertrag bis zu drei Monate ruhen lassen.</p></section>
+<form action="/kuendigung-senden" method="post">
+  <label for="grund">Warum möchten Sie kündigen?</label>
+  <select id="grund" name="grund"><option>Zu teuer</option><option>Zu wenig Zeit</option></select>
+  <label for="email">E-Mail</label><input id="email" name="email" type="email" required>
+  <button type="submit">Jetzt kündigen</button>
+</form>
+</body></html>

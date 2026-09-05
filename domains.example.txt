@@ -1,0 +1,10 @@
+# Domainliste fuer den Kuendigungsstrecken-Audit.
+# Eine Domain pro Zeile. Alles ab '#' ist Kommentar.
+# Schema und "www." koennen weggelassen werden; ohne Schema wird https genommen.
+#
+#   beispiel-streamdienst.de
+#   https://beispiel-fitness.de
+#   www.beispiel-magazin.de/preise      -> beispiel-magazin.de
+#
+# Ohne Eintraege laeuft nichts: die zu pruefenden Domains gehoeren bewusst
+# nicht ins Repository, damit niemand versehentlich fremde Seiten abruft.

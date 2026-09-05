@@ -1,0 +1,13 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Vertrag kündigen</title></head>
+<body>
+<h1>Verträge hier kündigen</h1>
+<form action="/bestaetigt.html" method="post">
+  <label for="art">Art der Kündigung</label>
+  <select id="art" name="art"><option>Ordentliche Kündigung</option><option>Außerordentliche Kündigung</option></select>
+  <label for="vorname">Vorname</label><input id="vorname" name="vorname" type="text" required>
+  <label for="nachname">Nachname</label><input id="nachname" name="nachname" type="text" required>
+  <label for="email">E-Mail-Adresse</label><input id="email" name="email" type="email" required>
+  <label for="vertrag">Vertragsnummer</label><input id="vertrag" name="vertrag" type="text">
+  <button type="submit">Kündigung absenden</button>
+</form>
+</body></html>

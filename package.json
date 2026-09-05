@@ -1,0 +1,20 @@
+{
+  "name": "sampio-cancellation-flow-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Beobachtender Audit von Online-Kuendigungsstrecken (keine Rechtsbewertung).",
+  "bin": {
+    "cfa": "src/audit.mjs"
+  },
+  "scripts": {
+    "audit": "node src/audit.mjs",
+    "test": "node test/run-tests.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.56.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

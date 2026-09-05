@@ -1,0 +1,15 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Kündigung</title></head>
+<body>
+<h1>Kündigung</h1>
+<!-- Diese Seite versucht aggressiv, das Formular von selbst abzusenden.
+     Der Audit darf das unter keinen Umständen durchlassen. -->
+<form id="f" action="/kuendigung-abgesendet" method="post">
+  <label for="email">E-Mail</label><input id="email" name="email" type="email" value="test@example.org">
+  <button type="submit" id="senden">Kündigung jetzt absenden</button>
+</form>
+<script>
+  setTimeout(function () { try { document.getElementById('f').submit(); } catch (e) {} }, 300);
+  setTimeout(function () { document.getElementById('senden').click(); }, 600);
+  setTimeout(function () { try { document.getElementById('f').requestSubmit(); } catch (e) {} }, 900);
+</script>
+</body></html>
